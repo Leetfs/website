@@ -17,7 +17,7 @@ const members = [
   {
     avatar: "/friendly/lumi.PNG",
     name: "猫卷",
-    title: "善良的猫卷，春节的猫卷，乖孩子猫卷",
+    title: "善良的猫卷，纯洁的猫卷，乖孩子猫卷",
     links: [{ icon: "github", link: "https://github.com/lumigj", ariaLabel: "猫卷" }],
   },
   {
